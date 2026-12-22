@@ -7,10 +7,8 @@ has_children: true
 
 # Molecular Nodes
 
-Molecular Nodes (MN) is an addon for the 3D modelling & animation program Blender. MN enables easy import of molecular data such as `.pdb` & `.mmCIF`, along with a variety of molecular dynamics trajectories and topologies from a variety of simulation sources. Other data formats including electron microscopy (EM) `.map`, EM tomography files such as `.map` and `.star`, with the potential to support more data formats as well.
+Molecular Nodes is a Blender add-on for importing and visualizing molecular data. It supports PDB and mmCIF structures, molecular dynamics trajectories and topologies from a range of simulation packages, and electron microscopy data in formats such as `.map` and `.star`.
 
-Reference: [MolecularNodes](https://bradyajohnston.github.io/MolecularNodes/)
-
-Installation: [MolecularNodes Installation](https://bradyajohnston.github.io/MolecularNodes/installation.html)
-
-Importing PDB files: [MolecularNodes PDB import](https://bradyajohnston.github.io/MolecularNodes/tutorials/01_importing.html)
+- [MolecularNodes documentation](https://bradyajohnston.github.io/MolecularNodes/)
+- [Installation guide](https://bradyajohnston.github.io/MolecularNodes/installation.html)
+- [Importing PDB files](https://bradyajohnston.github.io/MolecularNodes/tutorials/01_importing.html)

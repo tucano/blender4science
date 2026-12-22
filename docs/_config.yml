@@ -21,7 +21,7 @@
 email: davide.rambaldi@gmail.com
 title: Blender4Science
 description: >- # this means to ignore newlines until "baseurl:"
-  Blender for science: tutorials, resources and workflows.
+  Blender for science: tutorials, resources, and workflows.
 baseurl: "/blender4science" # the subpath of your site, e.g. /blog
 url: "https://tucano.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  tucano

@@ -5,49 +5,42 @@ parent: Atomic Blender
 nav_order: 3
 ---
 
-## LOAD A PDB FILE
+## Shade a DNA molecule
 
 ### Setup
 
- * Blender version 4.0
- * Blender empty file
+- Blender 4.0
+- A new Blender file
 
-### PDB FILE
+### Workflow
 
-Dna molecule: 
+1. Delete the default cube with `X`.
+2. Import [dna.pdb](https://raw.githubusercontent.com/tucano/blender4science/main/course_material/Atomic_Blender/03_DNA_pdb/dna.pdb).
+3. Use the import settings shown below.
 
-[dna.pdb](https://raw.githubusercontent.com/tucano/blender4science/main/course_material/Atomic_Blender/03_DNA_pdb/dna.pdb)
+    ![Import settings for the DNA PDB file](../../assets/images/DNA_Import.png)
 
-### WORKFLOW
+4. In the Outliner, hide everything except the oxygen atoms.
+5. Add a **Subdivision Surface** modifier to the `Oxygen_ball` mesh to smooth the sphere.
+6. Use a Noise Texture to vary the color of the matte surface.
+7. Select `Oxygen_ball` and open **Material Properties** to find the `Oxygen` material.
+8. Switch to the **Shading** workspace to edit the material nodes.
+9. Set **Base Color** to the hex value `344EFF`.
+10. Set **Roughness** to `1.0` and **Metallic** to `0.0`.
+11. Press `Shift+A` to add a **Noise Texture** node.
+12. Use a Color Ramp to restrict the noise to a specific range of colors.
+13. Press `Shift+A` to add a **Color Ramp** node. Connect the Noise Texture’s **Fac** output to the ramp’s **Fac** input and the ramp’s **Color** output to **Base Color**.
+14. Apply this material to the other atom meshes.
+15. Select the light and delete it with `X`.
+16. In **World Properties**, enable **Use Nodes** for the world surface.
+17. In the Shader Editor, switch from **Object** to **World**.
+18. Press `Shift+A` to add a **Sky Texture**. Use **Hosek/Wilkie** for Eevee and set **Ground Albedo** to `0.35`.
+19. Zoom the viewport out from the molecule.
+20. Select the camera and press `Ctrl+Alt+Numpad 0` to align it to the current view.
+21. Set the camera’s **Clip End** to 2,000 meters.
+22. Insert a keyframe for the camera’s location.
+23. Go to frame 100.
+24. Press `G`, then `Z` twice, to move the camera forward along its local Z axis.
+25. Insert a second location keyframe.
 
-1. Delete the cube with `X`
-2. Import file [dna.pdb](https://raw.githubusercontent.com/tucano/blender4science/main/course_material/Atomic_Blender/03_DNA_pdb/dna.pdb)
-3. Import options:
-
-    ![DNA import options](../../assets/images/DNA_Import.png)
-
-4. In the outlier hide all except Oxygen atoms
-5. Add to the Oxygen_ball mesh a subdivision modifier to increase sphere resolution
-6. We try to make a shader with some roughness (noise) on the surface and possibly less shiny
-7. Select the Oxygen_ball mesh and open the Material properties. There is a material named Oxygen
-8. Go to shading mode: here we can control the shading using nodes and connections
-9. Set the base color to: `344EFF` (Hex)
-10. Roughness `1.0` and Metallic `0.0`
-11. Add some noise: `SHIFT-A` and add a Noise texture: Rainbow noise!
-12. Instead of a rainbow noise I want the noise on a specific color range (color ramp)
-13. `SHIFT-A` and add a color ramp
-14. Use this material for all ball mesh models
-15. Remove the light with `X`
-16. In properties Scene --> World set the Surface to use Nodes.
-17. Move to Shading view
-18. `SHIFT-A` to add a Sky Texture with mode Hosek/Wilkie (EEVE) and Ground albedo `0.35`
-19. Move the view far away from the molecule
-20. Align camera with view: select camera and `CTRL-ALT-Numpad0`
-21. Increase clipping End to 2000 meters
-22. Add a keyframe for the location of camera
-23. Go to frame 100
-24. Move camera forward on his Z axis with `GZZ`
-25. Add a second keyframe
-
-Blender file: [dna.blend](https://github.com/tucano/blender4science/raw/main/course_material/Atomic_Blender/03_DNA_pdb/dna.blend)
-
+[Download the Blender file](https://github.com/tucano/blender4science/raw/main/course_material/Atomic_Blender/03_DNA_pdb/dna.blend).

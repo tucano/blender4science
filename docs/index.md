@@ -8,9 +8,9 @@ reel_youtubeId: LNLLu8SQlWc
 
 # Blender 4 for scientists
 
-Blender is a software with a steep learning curve and the first hours of hands-on can be traumatic. 
+Blender has a steep learning curve, especially when you first start using it.
 
-Here you find tutorials and workflows that can be useful for the production of scientific video and images.
+These tutorials and workflows show you how to create scientific images, animations, and videos with Blender.
 
 {% include youtubePlayer.html id=page.reel_youtubeId %}
 

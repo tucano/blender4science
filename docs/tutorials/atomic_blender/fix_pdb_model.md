@@ -5,31 +5,22 @@ parent: Atomic Blender
 nav_order: 2
 ---
 
-## LOAD A PDB FILE
+## Fix a PDB model
 
 ### Setup
 
- * Blender version 4.0
- * Blender empty file
+- Blender 4.0
+- A new Blender file
 
-### PDB MOLECULE
+### PDB molecule
 
-Got a structure of ciprofloxacin in SDF format from here: 
+The ciprofloxacin model comes from an [SDF file on Mol-Instincts](https://www.molinstincts.com/sdf-mol-file/ciprofloxacin-sdf-CT1000048109.html). It was converted to PDB with the [UNM 3D structure converter](https://datascience.unm.edu/tomcat/biocomp/convert). If the converter returns a division-by-zero error, try a different converter.
 
-https://www.molinstincts.com/sdf-mol-file/ciprofloxacin-sdf-CT1000048109.html
+### Workflow
 
-translated to PDB with: 
-
-https://datascience.unm.edu/tomcat/biocomp/convert (3D)
-
-Sometimes you get DivisionByZero, try to use a different converter.
-
-### WORKFLOW
-
-1. Delete the cube with `X`
-2. Import file [Ciprofloxacin](https://raw.githubusercontent.com/tucano/blender4science/main/course_material/Atomic_Blender/02_fix_pdb/ciprofloxacin.pdb)
-
-3. Import Settings:
+1. Delete the default cube with `X`.
+2. Import [ciprofloxacin.pdb](https://raw.githubusercontent.com/tucano/blender4science/main/course_material/Atomic_Blender/02_fix_pdb/ciprofloxacin.pdb).
+3. Use the following import settings.
 
     | Parameter     | Value      |
     |:--------------|:-----------|
@@ -39,38 +30,36 @@ Sometimes you get DivisionByZero, try to use a different converter.
     | Bonds         | Active     |
     | Bond radius   | 0.1        |
 
-4. Now we are going to merge all atoms and sticks to create a unique mesh. We will work in the Outlier
-5. Select Hydrogen and hide it, notice that the sticks are closed. 
-6. Remove the cups just deleting the underling model (Hydrogen_sticks_cup)
-7. Do the same for all sticks: extra faces will interfere with shading.
-8. Convert the instance of Carbon_Stick_mesh to a real mesh: `CTRL-A` and make instance real.
-9. Select an active stick with `CTRL-Click` and `CTRL-J` to join segments
-10. `TAB` to enter edit mode and than `M` and merge by distance to cleanup vertices
-11. Do this tedious thing for all the sticks, remember to go back in object mode.
-12. Join all sticks in a single mesh: select in outlier and `CTRL-J` and rename it `sticks`
-13. On Outlier, create a new collection under Scene collection (name: 'Molecule')
-14. In Outlier move the sticks object to the new collection
-15. Do the same with atoms:
-    - `CTRL-A` make instance real
-    - `CTRL-Click` and select one atom
-    - `CTRL-J` and join all
-    - `TAB` and `M` to merge by distance
-16. Merge all atoms together with `CRTL-J`
-17. Named it balls and move to the collection `Molecule`
-18. Select balls: In the Material properties you notice there are multiple materials: rename them as XXX.Atoms (example: Carbon.Atoms)
-19. Now we want to separate the bonds and atoms materials. Select sticks and make new materials called XXX.Bonds
-20. We can now merge sticks and balls with `CTRL-J`
-21. Rename final mesh `Ciprofloxacin`
-22. Now that we have a single molecule we can do a lot of cool things! For example let's WAVE this molecule for no reason!
-23. On Modifiers add a Wave modifier, play animation and see your molecule waving!
-24. Add a rotating animation: 
-    - Remove the wave
-    - `N` for item properties
-    - `I` overing 'Rotation' to insert a keyframe
-    - Go to frame 100
-    - Rotate 360 on Z axis with `RZ360`
-    - Go to frame 120
-    - Rotate again on Z axis 360
-25. Render animation (EEVE)
+4. Use the Outliner to organize the atoms and bonds before joining them into a single mesh.
+5. Hide the hydrogen atoms. You’ll see that the ends of the sticks are capped.
+6. Delete the cap object (`Hydrogen_sticks_cup`).
+7. Remove the caps from the other sticks too. These extra faces can interfere with shading.
+8. Select the `Carbon_Stick_mesh` instances, press `Ctrl+A`, and choose **Make Instances Real**.
+9. Select the stick segments with one segment active, then press `Ctrl+J` to join them.
+10. Press `Tab` to enter Edit Mode, select the vertices, then press `M` and choose **By Distance** to merge overlapping vertices.
+11. Return to Object Mode and repeat these steps for each type of stick.
+12. Select all the stick objects in the Outliner, press `Ctrl+J`, and name the resulting mesh `sticks`.
+13. In the Outliner, create a collection named `Molecule` under **Scene Collection**.
+14. Move `sticks` to the `Molecule` collection.
+15. Repeat the cleanup for each type of atom.
+    - Press `Ctrl+A` and choose **Make Instances Real**.
+    - Select the atoms of the same type with one atom active.
+    - Press `Ctrl+J` to join them.
+    - Enter Edit Mode with `Tab`, select the vertices, then press `M` and choose **By Distance**.
+16. In Object Mode, select the atom meshes and press `Ctrl+J` to join them.
+17. Name the resulting mesh `balls` and move it to the `Molecule` collection.
+18. Select `balls` and open **Material Properties**. Rename the materials by element, using names such as `Carbon.Atoms`.
+19. Select `sticks` and create separate materials for the bonds, using names such as `Carbon.Bonds`.
+20. Select `sticks` and `balls`, then press `Ctrl+J` to join them.
+21. Name the final mesh `Ciprofloxacin`.
+22. To try a simple deformation, add a **Wave** modifier.
+23. Play the animation to see the effect on the molecule.
+24. To animate the molecule’s rotation, follow these steps.
+    - Remove the **Wave** modifier.
+    - Press `N` to open the sidebar and select the **Item** tab.
+    - Hover over **Rotation** and press `I` to insert a keyframe.
+    - At frame 100, set **Z Rotation** to `360°` and insert another rotation keyframe.
+    - At frame 120, set **Z Rotation** to `720°` and insert the final rotation keyframe.
+25. Render the animation with Eevee.
 
-Blender file: [02_fix_pdb_complete.blend](https://github.com/tucano/blender4science/raw/main/course_material/Atomic_Blender/02_fix_pdb/02_fix_pdb_complete.blend)
+[Download the completed Blender file](https://github.com/tucano/blender4science/raw/main/course_material/Atomic_Blender/02_fix_pdb/02_fix_pdb_complete.blend).

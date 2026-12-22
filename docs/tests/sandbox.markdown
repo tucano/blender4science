@@ -16,13 +16,13 @@ graph TD;
 ```
 
 
-## BLENDER FILE
+## Blender file
 
 [heart.blend](https://github.com/tucano/blender4science/raw/main/course_material/3DBodyParts/heart.blend)
 
 
 
-## TABLE
+## Table
 
 | Parameter     | Value      |
 |:--------------|:-----------|

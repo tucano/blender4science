@@ -5,26 +5,26 @@ parent: Molecular Nodes
 nav_order: 2
 ---
 
-## NUCLEOSOMES
+## Nucleosomes
 
 ### Setup
 
- * Blender version 4.0
- * Blender empty file
- * Molecular Nodes installed
+- Blender 4.0
+- A new Blender file
+- The Molecular Nodes add-on
 
 ### Reference
 
-![3AV2](../../assets/images/3av2_assembly.jpeg)
+![PDB assembly 3AV2](../../assets/images/3av2_assembly.jpeg)
 
 ### Workflow
 
-1. As usual we delete the cube with `X`
-2. Load PDB model 3av2 with default Preset
-3. Wipe out all block from geometry nodes and create this blocks:
+1. Delete the default cube with `X`.
+2. Import PDB structure `3AV2` using the default preset.
+3. Replace the existing Geometry Nodes setup with the nodes shown below.
 
-    ![3av2 nodes](../../assets/images/3av2_nodes.png)
+    ![Geometry Nodes setup for the nucleosome model](../../assets/images/3av2_nodes.png)
 
-4. Render the image:
+4. Render the image.
 
-    ![3av2](../../assets/images/nucleosome.png)
+    ![Rendered nucleosome model](../../assets/images/nucleosome.png)

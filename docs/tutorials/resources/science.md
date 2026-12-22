@@ -8,34 +8,25 @@ asset_library_youtubeId: 4TC1WjKiMwQ
 
 ## CGFigures tutorials
 
-From Dr. Joseph G. Manion, a collection of tutorials on Blender for scientists.
+Dr. Joseph G. Manion’s CGFigures tutorials show how to use Blender for scientific visualization.
 
- * [CGFigures YouTube Channel](https://www.youtube.com/@CGFigures/videos){:target="_blank"}
-
- * [Blender and Science serie](https://www.youtube.com/watch?v=AEIPcyNDTv8&list=PLcKSD7d0T-HADHS9DHsIfMhso8FLIkReM){:target="_blank"}
-
+- [CGFigures YouTube channel](https://www.youtube.com/@CGFigures/videos){:target="_blank"}
+- [Blender and Science series](https://www.youtube.com/watch?v=AEIPcyNDTv8&list=PLcKSD7d0T-HADHS9DHsIfMhso8FLIkReM){:target="_blank"}
 
 ## CGFigures Asset Library
 
-There is also a huge asset library with interesting resources: 
+The [CGFigures Asset Library](https://drive.google.com/file/d/13XNjSc-1tvu_PbYemllN7nUGf7vqGc1O/view?usp=sharing){:target="_blank"} contains scientific models you can use in your Blender projects.
 
-[CGFigures Assets Library](https://drive.google.com/file/d/13XNjSc-1tvu_PbYemllN7nUGf7vqGc1O/view?usp=sharing){:target="_blank"}
+1. Download and unzip the library.
+2. Move the extracted folder to a permanent location, such as `~/Documents/Blender/` on macOS.
+3. Open Blender.
+4. Go to **Edit → Preferences → File Paths → Asset Libraries** and add the folder.
+5. Set **Import Method** to **Append**.
+6. Save your preferences.
+7. Open the Asset Browser to browse the library.
 
+![CGFigures models in Blender’s Asset Browser](../../assets/images/AssetLibrary_CGFigures.png)
 
-To install the library in your Blender instance:
-
-1. Download and unzip the library
-2. Move the library somewhere (in OSX I can suggest: `~/Documents/Blender/`)
-3. Open Blender
-4. Go to `Edit` --> `Preferences` --> `File Paths` --> `Asset Libraries`
-5. Set as Import Method `Append` (without Reuse)
-6. Save preferences
-7. Open a window with asset browser: you now have a huge library of scientific models!
-
-![AssetLibrary_CGFigures](../../assets/images/AssetLibrary_CGFigures.png)
-
-
-Video tutorial on how to use the library in your project:
+Watch the tutorial to see how to use the library in a project.
 
 {% include youtubePlayer.html id=page.asset_library_youtubeId %}
-

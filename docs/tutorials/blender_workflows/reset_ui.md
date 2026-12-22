@@ -7,22 +7,21 @@ nav_order: 0
 
 ## Reset the Blender UI
 
-If you end up with a messy UI like this one:
+If your file opens with a cluttered interface, you can reopen it using Blender’s default layout.
 
-![MessyUI](../../assets/images/MessyUI.png)
-
-Use this workflow to reset the UI.
+![A cluttered Blender interface](../../assets/images/MessyUI.png)
 
 ### Setup
 
- * Blender version 4.0
- * Blender empty file
+- Blender 4.0
 
 ### Workflow
 
-1. Save the messy UI file
-2. `File` --> `New` --> `General` and open a new empty file 
-3. `File` --> `Open` and select your messy UI file
-4. In the open options (use the little triangle on top right) deselect `Load UI` 
-    ![Open_LoadUI](../../assets/images/Open_LoadUI.png)
-5. Open the file, the UI is resetted to the default
+1. Save your Blender file.
+2. Choose **File → New → General** to open a fresh file with the default layout.
+3. Choose **File → Open** and select the file you saved.
+4. In the file browser, expand the options in the upper-right corner and clear **Load UI**.
+
+    ![Load UI checkbox in the file browser](../../assets/images/Open_LoadUI.png)
+
+5. Open the file. Blender will use the default interface layout.

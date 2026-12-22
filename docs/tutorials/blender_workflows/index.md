@@ -7,4 +7,4 @@ has_children: true
 
 # Blender Workflows
 
-Collection of useful workflows in blender.
+A collection of practical Blender workflows.

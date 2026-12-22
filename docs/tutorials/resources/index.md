@@ -7,4 +7,4 @@ has_children: true
 
 # Resources
 
-A collection of useful resources: video tutorial, assets ready to use in your project and more.
+Find video tutorials and ready-to-use assets for your Blender projects.
